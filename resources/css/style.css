@@ -1,0 +1,53 @@
+body {
+
+    font-family: 'Nunito', sans-serif;
+}
+
+
+:root {
+    --main: #C1121F;     /* Rosso principale */
+    --secondaryC: #780000; /* Rosso scuro secondario */
+    --darkC: #000000;    /* Nero */
+    --whiteC: #FDF6E3;   /* Bianco panna */
+    --accentC: #8D0801;  /* Rosso accent */
+}
+
+.text-main {
+    color: var(--main);
+}
+
+.text-secondaryC {
+    color: var(--secondaryC);
+}
+
+.text-darkC {
+    color: var(--darkC);
+}
+
+.text-whiteC {
+    color: var(--whiteC);
+}
+
+.text-accentC {
+    color: var(--accentC);
+}
+
+.bg-main {
+    background-color: var(--main);
+}
+
+.bg-secondaryC {
+    background-color: var(--secondaryC);
+}
+
+.bg-darkC {
+    background-color: var(--darkC);
+}
+
+.bg-whiteC {
+    background-color: var(--whiteC);
+}
+
+.bg-accentC {
+    background-color: var(--accentC);
+}
