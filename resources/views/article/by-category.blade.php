@@ -17,10 +17,10 @@
                         <h5 class="card-title">{{$article->title}}</h5>
                         <p class="card-subtitle">{{$article->subtitle}}</p>
                     </div>
-                    <div class="card-footer d-flex justify-content-between align-items-center">
+                    <div class="card-footer d-flex justify-content-between align-items-center bg-main">
                         <p> redatto il {{$article->created_at->format('d/m/Y')}} <br>
                             da <a href="{{route('article.byUser', $article->user)}}" class="text-capitalize text-muted">{{$article->user->name}}</a> </p>
-                        <a href="{{route('article.show', $article)}}" class="btn bg-main">leggi</a>
+                        <a href="{{route('article.show', $article)}}" class="btn bg-whiteC">leggi</a>
                     </div>
                 </div>
             </div>

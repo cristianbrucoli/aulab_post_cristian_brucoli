@@ -20,9 +20,9 @@
                         <a href="{{route('article.byCategory', $article->category)}}" class="text-capitalize fw-bold text-muted">{{$article->category->name}}</a>
                     </p>
                     </div>
-                    <div class="card-footer d-flex justify-content-between align-items-center">
+                    <div class="card-footer d-flex justify-content-between align-items-center bg-main">
                         <p> redatto il {{$article->created_at->format('d/m/Y')}} </p>
-                        <a href="{{route('article.show', $article)}}" class="btn bg-main">leggi</a>
+                        <a href="{{route('article.show', $article)}}" class="btn bg-whiteC">leggi</a>
                     </div>
                 </div>
             </div>

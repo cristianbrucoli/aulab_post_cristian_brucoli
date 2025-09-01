@@ -14,12 +14,15 @@
         <li class="nav-item">
           <a class="nav-link active" aria-current="page" href="{{ route('article.index') }}">tutti gli articoli</a>
         </li>
+        <li class="nav-item">
+          <a class="nav-link active" aria-current="page" href="{{ route('careers') }}">lavora con noi</a>
+        </li>
         @auth
         <li class="nav-item">
-          <a class="nav-link" href="{{route('article.create')}}">inserisci un articolo</a>
+          <a class="nav-link active" href="{{route('article.create')}}">inserisci un articolo</a>
         </li>
         <li class="nav-item dropdown">
-          <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+          <a class="nav-link dropdown-toggle active" href="#" role="button" data-bs-toggle="dropdown" aria-expanded="false">
             ciao {{ Auth::user()->name }}
           </a>
           <ul class="dropdown-menu bg-whiteC">
@@ -29,6 +32,13 @@
             <form action="{{ route('logout') }}" method="POST" id="form-logout" class="d-none">
               @csrf
             </form>
+            @if (Auth::user()->is_admin)
+              <li><a class="dropdown-item" href="{{ route('admin.dashboard') }}">dashboard admin</a></li>
+            @endif
+
+            @if (Auth::user()->is_revisor)
+              <li><a class="dropdown-item" href="{{ route('revisor.dashboard') }}">dashboard revisor</a></li>
+            @endif
           </ul>
         </li>
 
