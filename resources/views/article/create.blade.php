@@ -52,6 +52,14 @@
                     <span class="text-accentC">{{$message}}</span>
                     @enderror
                 </div>
+                <div class="mb-3">
+                    <label for="tags" class="form-label">Tags</label>
+                    <input type="text" class="form-control" id="tags" name="tags" value="{{ old('tags') }}">
+                    <span class="small text-muted fst-italic">dividi ogni tag con una virgola</span>
+                    @error('tags')
+                    <span class="text-accentC">{{$message}}</span>
+                    @enderror
+                </div>
                 <div class="mt-3 d-flex justify-content-center flex-column align-items-center">
                     <button type="submit" class="btn bg-main">inserisci articolo</button>
                     <a href="{{ route('homepage') }}" class="text-accentC mt-2">torna alla home</a>

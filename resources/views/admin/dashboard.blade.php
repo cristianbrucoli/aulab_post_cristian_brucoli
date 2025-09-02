@@ -40,6 +40,30 @@
         </div>
     </div>
 
+    <hr>
+    <div class="container my-5 bg-whiteC">
+        <div class="row justify-content-center">
+            <div class="col-12">
+                <h2>tutti i tags</h2>
+                <x-metainfo-table :metaInfos="$tags" metaType="tags" />
+              
+            </div>
+        </div>
+    </div>
+
+    <div class="container my-5 bg-whiteC">
+        <div class="d-flex justify-content-between">
+            <h2>tutte le categorie</h2>
+            <form action="{{route('admin.storeCategory')}}" method="POST" class="w-50 d-flex m-3">
+                @csrf
+                <input type="text" name="name" placeholder="inserisci una nuova categoria" class="form-control me-2">
+                <button type="submit" class="btn bg-main">inserisci</button>
+            </form>
+        </div>
+              <x-metainfo-table :metaInfos="$categories" metaType="categorie" />
+    </div>
+    
+
 
 
 
