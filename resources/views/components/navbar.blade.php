@@ -39,6 +39,10 @@
             @if (Auth::user()->is_revisor)
               <li><a class="dropdown-item" href="{{ route('revisor.dashboard') }}">dashboard revisor</a></li>
             @endif
+
+            @if (Auth::user()->is_writer)
+              <li><a class="dropdown-item" href="{{ route('writer.dashboard') }}">dashboard writer</a></li>
+            @endif
           </ul>
         </li>
 
